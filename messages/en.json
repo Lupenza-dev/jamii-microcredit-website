@@ -1,0 +1,624 @@
+{
+  "meta": {
+    "siteTitle": "Jamii Microcredit: Loans that grow with your community",
+    "siteDescription": "Licensed microfinance in Tanzania. Group loans, quick salary loans, asset financing and business loans from 3.5% interest per month. Fast approval, flexible repayment, no hidden fees.",
+    "pages": {
+      "loans": { "title": "Loan Products", "description": "Compare Jamii Microcredit loans: group loans, quick salary loans, asset financing and business loans, from 3.5% per month." },
+      "howToApply": { "title": "How to Apply", "description": "Simple steps to apply for a Jamii Microcredit loan, the documents you need, and how disbursement and repayment work." },
+      "about": { "title": "About Us", "description": "Our story, vision, mission and values: a Tanzanian microfinance institution built for communities." },
+      "contact": { "title": "Contact Us", "description": "Call, WhatsApp or visit a Jamii Microcredit branch. Find our address, working hours and map." },
+      "apply": { "title": "Apply for a Loan", "description": "Apply online for a Jamii Microcredit loan in a few minutes. A loan officer will contact you." },
+      "faq": { "title": "Frequently Asked Questions", "description": "Answers about borrowing limits, interest, approval times, collateral, repayment and mobile money." },
+      "privacy": { "title": "Privacy Policy", "description": "How Jamii Microcredit collects, uses and protects your personal information." },
+      "terms": { "title": "Terms & Conditions", "description": "Terms and conditions for using the Jamii Microcredit website and services." }
+    }
+  },
+  "common": {
+    "applyNow": "Apply Now",
+    "learnMore": "Learn more",
+    "learnMoreAbout": "Learn more about {name}",
+    "calculateLoan": "Calculate Your Loan",
+    "callUs": "Call us",
+    "callNow": "Call now",
+    "whatsapp": "WhatsApp",
+    "chatOnWhatsapp": "Chat on WhatsApp",
+    "skipToContent": "Skip to main content",
+    "fromRate": "From {rate} per month",
+    "perMonth": "per month",
+    "months": "{count, plural, one {# month} other {# months}}",
+    "upTo": "Up to {value}",
+    "getDirections": "Get directions",
+    "viewAllLoans": "View all loans",
+    "home": "Home",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "hours": "Working hours",
+    "breadcrumb": "Breadcrumb"
+  },
+  "hours": {
+    "weekdays": "Mon – Fri",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "short": "Mon–Fri {weekdays} · Sat {saturday}"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "loans": "Loans",
+    "allLoans": "All loan products",
+    "allLoansText": "Compare every loan side by side",
+    "howToApply": "How to Apply",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "theme": {
+    "label": "Change theme",
+    "title": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "label": "Change language",
+    "title": "Language",
+    "en": "English",
+    "sw": "Kiswahili"
+  },
+  "footer": {
+    "description": "Accessible, affordable and responsible loans for individuals, groups and businesses across Tanzania.",
+    "licence": "Licensed by the Bank of Tanzania as a Tier 2 Microfinance Service Provider. Licence No. {licence}",
+    "loans": "Loans",
+    "company": "Company",
+    "support": "Support",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "rights": "© {year} {name}. All rights reserved.",
+    "followUs": "Follow us",
+    "social": {
+      "facebook": "Jamii Microcredit on Facebook",
+      "instagram": "Jamii Microcredit on Instagram",
+      "x": "Jamii Microcredit on X",
+      "linkedin": "Jamii Microcredit on LinkedIn"
+    }
+  },
+  "whatsapp": {
+    "prefill": "Hello Jamii Microcredit, I would like to know more about your loans.",
+    "button": "Chat with us on WhatsApp"
+  },
+  "mobileBar": {
+    "label": "Quick actions",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "apply": "Apply"
+  },
+  "hero": {
+    "eyebrow": "Licensed microfinance · Tanzania",
+    "title": "Financial support that grows with you and your community.",
+    "subtitle": "Fast approval, flexible repayment and transparent pricing, for individuals, groups and businesses across Tanzania.",
+    "rateBadge": "Loans from {rate} interest per month",
+    "trust": {
+      "licensed": "Licensed",
+      "fast": "Fast disbursement",
+      "noHidden": "No hidden fees",
+      "local": "Local branches"
+    },
+    "imageAlt": "A Tanzanian shop owner standing proudly in front of her small business",
+    "card": {
+      "title": "Loan summary",
+      "product": "Business Loan",
+      "amount": "Amount",
+      "term": "Term",
+      "monthly": "Monthly payment",
+      "status": "Approved",
+      "rate": "Rate",
+      "disbursed": "Sent to M-Pesa"
+    }
+  },
+  "stats": {
+    "label": "Jamii Microcredit in numbers",
+    "customers": "Customers served",
+    "disbursed": "Loans disbursed",
+    "branches": "Branches",
+    "years": "Years of service"
+  },
+  "loans": {
+    "eyebrow": "Our loans",
+    "title": "A loan for every stage of growth",
+    "description": "Four products designed around how Tanzanians earn, save and build, all with the same transparent rate.",
+    "items": {
+      "group": {
+        "title": "Group Loans",
+        "short": "For VICOBA, women and youth groups. Group guarantee instead of heavy collateral.",
+        "tagline": "Grow together. Borrow on the strength of your group.",
+        "description": "Group loans let registered community groups, VICOBA, and women and youth groups access finance using a group guarantee instead of heavy collateral. Members support one another, and repayments fit the group's weekly or monthly meeting cycle.",
+        "highlights": ["Group guarantee, no heavy collateral", "Weekly or monthly repayment", "For VICOBA, women & youth groups"],
+        "features": [
+          "Group guarantee replaces heavy collateral",
+          "Weekly or monthly repayment aligned to your meetings",
+          "Loan officer support and financial literacy sessions",
+          "Repeat loans with higher limits for good repayment",
+          "Repay by mobile money, bank or at a branch"
+        ],
+        "whoFor": [
+          "Registered VICOBA and savings groups",
+          "Women's groups and youth groups",
+          "Community groups of 5 or more members running small businesses"
+        ],
+        "faq": [
+          { "q": "How many members does a group need?", "a": "Groups typically need at least 5 active members. Your loan officer will confirm the exact requirement for your area." },
+          { "q": "What happens if one member cannot pay?", "a": "Under the group guarantee, members agree to support each other. Talk to us early. We will work with the group to find a solution." },
+          { "q": "Does our group need to be registered?", "a": "Yes. We ask for a registration certificate or constitution and minutes of the meeting that approved the loan." }
+        ]
+      },
+      "salary": {
+        "title": "Quick Salary Loans",
+        "short": "For salaried employees. Minimal paperwork and repayment through salary deduction.",
+        "tagline": "Quick cash for employees, repaid straight from your salary.",
+        "description": "Quick salary loans are for permanent and contract employees of government and approved private employers. Paperwork is minimal, turnaround is quick, and repayment is handled through salary deduction (employer check-off), so you never miss a due date.",
+        "highlights": ["Minimal paperwork", "Quick turnaround", "Repaid via salary deduction"],
+        "features": [
+          "Minimal paperwork: payslips, ID and employer letter",
+          "Quick turnaround after documents are complete",
+          "Automatic repayment through employer check-off",
+          "Terms of up to 36 months",
+          "Top-up available on existing loans"
+        ],
+        "whoFor": [
+          "Government employees",
+          "Employees of approved private companies",
+          "Staff on permanent or long-term contracts"
+        ],
+        "faq": [
+          { "q": "Does my employer need to work with Jamii?", "a": "Salary deduction works best where your employer has a check-off arrangement with us. If not, we can discuss alternative repayment options." },
+          { "q": "How much can I borrow?", "a": "The amount depends on your net salary and how much of it is already committed to other deductions. A loan officer will confirm your limit." },
+          { "q": "Can I get a top-up?", "a": "Yes. After a period of good repayment you may qualify for a top-up on your existing loan." }
+        ]
+      },
+      "asset": {
+        "title": "Asset Financing",
+        "short": "Finance a bodaboda, bajaji, equipment or household assets. The asset can serve as security.",
+        "tagline": "Own the tools that earn you money.",
+        "description": "Asset financing helps you buy the motorcycle (bodaboda), bajaji, equipment, machinery or household assets you need. The asset itself can serve as security, so you can start earning from it while you repay.",
+        "highlights": ["Bodaboda, bajaji & equipment", "The asset can serve as security", "Earn while you repay"],
+        "features": [
+          "Finance motorcycles, bajaji, machinery and equipment",
+          "The asset itself can serve as security",
+          "Pay directly to approved suppliers",
+          "Flexible down payment options",
+          "Terms of up to 24 months"
+        ],
+        "whoFor": [
+          "Bodaboda and bajaji riders who want to own their vehicle",
+          "Artisans and small manufacturers who need equipment",
+          "Households buying durable assets"
+        ],
+        "faq": [
+          { "q": "Can I choose my own supplier?", "a": "Yes, as long as the supplier can provide a proforma invoice and meets our basic checks. We often pay the supplier directly." },
+          { "q": "Is a down payment required?", "a": "Some assets require a down payment. The amount depends on the asset and your assessment." },
+          { "q": "Who owns the asset during the loan?", "a": "You use the asset from day one. It serves as security until the loan is fully repaid." }
+        ]
+      },
+      "business": {
+        "title": "Business Loans",
+        "short": "Working capital and expansion for SMEs and entrepreneurs, with terms based on cash flow.",
+        "tagline": "Stock up, expand and grow your business.",
+        "description": "Business loans give SMEs and entrepreneurs working capital to buy stock, expand premises or take on bigger orders. Terms are flexible and based on your business's cash flow, so repayments fit how your business actually earns.",
+        "highlights": ["Working capital & expansion", "Terms based on your cash flow", "For SMEs & entrepreneurs"],
+        "features": [
+          "Working capital for stock and inventory",
+          "Expansion finance for premises and equipment",
+          "Repayment plans based on your cash flow",
+          "Dedicated loan officer who visits your business",
+          "Repeat loans with higher limits"
+        ],
+        "whoFor": [
+          "Shop owners, traders and market vendors",
+          "Small and medium enterprises (SMEs)",
+          "Entrepreneurs (wajasiriamali) with a running business"
+        ],
+        "faq": [
+          { "q": "How long must my business have been operating?", "a": "We usually ask that your business has been running for at least 6 months. Your loan officer will confirm." },
+          { "q": "Do I need collateral?", "a": "It depends on the amount. Smaller loans may need little or no collateral; larger loans may require security such as assets or a guarantor." },
+          { "q": "Will you visit my business?", "a": "Yes. A loan officer visits to understand your business and agree a repayment plan that fits your cash flow." }
+        ]
+      }
+    }
+  },
+  "loanDetail": {
+    "whoFor": "Who it's for",
+    "features": "Key features",
+    "requirements": "What you'll need",
+    "requirementsAll": "Plus the documents required for all loans:",
+    "exampleTitle": "Example calculation",
+    "exampleText": "Borrow {amount} over {months} at {rate} per month:",
+    "exampleCta": "Try your own numbers",
+    "faq": "Questions about {name}",
+    "ctaTitle": "Ready to get started with {name}?",
+    "ctaText": "Apply online in a few minutes, or talk to a loan officer by phone or WhatsApp.",
+    "otherLoans": "Other loan products",
+    "maxAmount": "Maximum amount",
+    "maxTerm": "Maximum term",
+    "rate": "Interest rate"
+  },
+  "loansPage": {
+    "title": "Loan products",
+    "description": "Every Jamii loan comes with the same transparent rate, no hidden fees and a loan officer who knows your community.",
+    "compareTitle": "Compare at a glance",
+    "product": "Product",
+    "bestFor": "Best for",
+    "bestForValues": {
+      "group": "Community & savings groups",
+      "salary": "Salaried employees",
+      "asset": "Buying vehicles & equipment",
+      "business": "SMEs & traders"
+    }
+  },
+  "calculator": {
+    "eyebrow": "Loan calculator",
+    "title": "See what your loan will cost",
+    "description": "Move the sliders to estimate your monthly payment. No sign-up, no obligation.",
+    "loanType": "Loan type",
+    "amount": "Loan amount (TZS)",
+    "amountInput": "Loan amount in Tanzanian shillings",
+    "term": "Repayment period",
+    "results": "Your estimate",
+    "monthly": "Monthly installment",
+    "totalInterest": "Total interest",
+    "totalRepayment": "Total repayment",
+    "principal": "Amount borrowed",
+    "rate": "Interest rate",
+    "rateValue": "{rate} per month",
+    "method": "Method",
+    "methods": {
+      "flat": "Flat rate",
+      "reducing": "Reducing balance"
+    },
+    "breakdown": "Breakdown",
+    "principalShare": "Principal",
+    "interestShare": "Interest",
+    "disclaimer": "This is an estimate only. Final terms depend on assessment and approval.",
+    "cta": "Apply for this loan"
+  },
+  "howToApply": {
+    "eyebrow": "How to apply",
+    "title": "Five simple steps to your loan",
+    "description": "From choosing a loan to receiving your money, we keep it simple and keep you informed.",
+    "steps": {
+      "choose": { "title": "Choose your loan", "text": "Pick the product that fits your needs: group, salary, asset or business." },
+      "prepare": { "title": "Prepare documents", "text": "Gather your ID and the documents listed for your loan type." },
+      "apply": { "title": "Apply", "text": "Apply online, by phone, on WhatsApp or at any of our branches." },
+      "assessment": { "title": "Assessment & approval", "text": "A loan officer reviews your application quickly and contacts you." },
+      "receive": { "title": "Receive your money", "text": "Funds are sent to your bank account or mobile money wallet." }
+    },
+    "waysTitle": "Three ways to apply",
+    "ways": {
+      "online": { "title": "Apply online", "text": "Fill in our short form from your phone. It takes about 5 minutes.", "cta": "Start application" },
+      "call": { "title": "Call us", "text": "Speak to a loan officer who will guide you through every step.", "cta": "Call {phone}" },
+      "branch": { "title": "Visit a branch", "text": "Meet us in person at one of our branches near you.", "cta": "Find a branch" }
+    }
+  },
+  "requirements": {
+    "eyebrow": "Requirements",
+    "title": "What you need to apply",
+    "description": "Have these ready to speed up your application. Choose your loan type to see the full list.",
+    "tabsLabel": "Loan type",
+    "tabs": {
+      "all": "All loans",
+      "salary": "Salary loans",
+      "group": "Group loans",
+      "business": "Business loans",
+      "asset": "Asset financing"
+    },
+    "allNote": "Required for every loan, in addition to the product-specific documents.",
+    "note": "A loan officer may request additional documents depending on your assessment.",
+    "items": {
+      "nida": "NIDA ID (National ID) or another valid ID",
+      "photos": "Two recent passport-size photos",
+      "phone": "An active phone number (registered in your name)",
+      "address": "Proof of residence or a local government (Serikali ya Mtaa) introduction letter",
+      "employerLetter": "Employer introduction letter",
+      "payslips": "Your last 3 payslips",
+      "bankStatement": "Bank statement for the last 3–6 months",
+      "employmentContract": "Employment contract or staff ID",
+      "groupCertificate": "Group registration certificate or constitution",
+      "memberList": "List of members with contacts",
+      "minutes": "Group meeting minutes approving the loan",
+      "memberIds": "Copies of members' IDs",
+      "businessLicence": "Business licence",
+      "tin": "TIN (Taxpayer Identification Number)",
+      "businessStatements": "Business bank or mobile money statements",
+      "businessLocation": "Business location details",
+      "collateral": "Collateral details, where applicable",
+      "proforma": "Proforma invoice or quotation for the asset",
+      "assetId": "Valid ID of the applicant",
+      "guarantor": "Guarantor details",
+      "downPayment": "Down payment, if required"
+    }
+  },
+  "disbursement": {
+    "eyebrow": "Disbursement & repayment",
+    "title": "Getting your money, and paying it back",
+    "description": "Clear, convenient options at both ends of your loan.",
+    "disbursementTitle": "Disbursement (Utoaji wa Mkopo)",
+    "disbursementText": "Once your loan is approved, we send the money directly to your bank account or mobile money wallet.",
+    "timeline": "Typically within {min}–{max} hours after approval",
+    "channels": "Receive funds via",
+    "bankTransfer": "Bank transfer",
+    "repaymentTitle": "Repayment (Marejesho)",
+    "repaymentText": "Choose the repayment option that suits you, on a weekly or monthly schedule.",
+    "options": {
+      "mobile": "Mobile money",
+      "bank": "Bank deposit",
+      "salary": "Salary deduction (salary loans)",
+      "branch": "At any branch"
+    },
+    "schedules": "Weekly or monthly schedules",
+    "early": "Early repayment is welcome. Pay off your loan sooner and save on interest.",
+    "payDetails": "Payment details",
+    "lipaNamba": "Lipa Namba",
+    "bank": "Bank",
+    "account": "Account no.",
+    "detailsPending": "Payment details will be shared by your loan officer."
+  },
+  "why": {
+    "eyebrow": "Why Jamii",
+    "title": "Banking-grade trust, community-level care",
+    "description": "We are a licensed institution that never forgets who we serve.",
+    "items": {
+      "pricing": { "title": "Transparent pricing", "text": "{rate} per month, explained upfront. No hidden fees, ever." },
+      "fast": { "title": "Fast approval", "text": "Quick assessment and decisions, so you don't miss an opportunity." },
+      "flexible": { "title": "Flexible repayment", "text": "Weekly or monthly plans, via mobile money, bank or salary deduction." },
+      "local": { "title": "Local & community-focused", "text": "Rooted in Tanzanian communities, with branches close to you." },
+      "secure": { "title": "Secure & licensed", "text": "Licensed by the Bank of Tanzania. Your information is protected." },
+      "friendly": { "title": "Friendly loan officers", "text": "Real people who speak your language and understand your business." }
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Customer stories",
+    "title": "Growing with our customers",
+    "description": "Hear from the people and groups we work with.",
+    "sampleNotice": "Sample testimonials shown for layout only. Real customer stories coming soon.",
+    "sampleBadge": "Sample",
+    "previous": "Previous testimonial",
+    "next": "Next testimonial",
+    "rating": "Rated {rating} out of 5",
+    "items": {
+      "t1": { "occupation": "Food vendor (Mama Lishe)", "quote": "With my business loan I bought a bigger stove and more stock. Now I serve twice as many customers every day." },
+      "t2": { "occupation": "Bodaboda rider", "quote": "I used to rent my motorcycle. Through asset financing I now own it, and the repayments fit what I earn each week." },
+      "t3": { "occupation": "Women's savings group", "quote": "Our group loan helped twelve members expand their small businesses. The loan officer attends our meetings and guides us." },
+      "t4": { "occupation": "Teacher", "quote": "The salary loan was quick and the paperwork was simple. Repayment comes straight from my salary, so I never worry." },
+      "t5": { "occupation": "Hardware shop owner", "quote": "Jamii understood my cash flow and gave me a repayment plan that matches my busy and slow seasons." }
+    }
+  },
+  "vision": {
+    "eyebrow": "Who we are",
+    "title": "Purpose-driven finance for Tanzania",
+    "visionTitle": "Our vision",
+    "vision": "To be the most trusted microfinance partner empowering Tanzanian communities to achieve financial independence.",
+    "missionTitle": "Our mission",
+    "mission": "To provide accessible, affordable and responsible financial services to individuals, groups and businesses, with integrity and a deep commitment to our customers' growth.",
+    "valuesTitle": "Our core values",
+    "values": {
+      "integrity": { "title": "Integrity", "text": "We do what we say, and we say it honestly." },
+      "customer": { "title": "Customer focus", "text": "Every product starts with our customers' real needs." },
+      "transparency": { "title": "Transparency", "text": "Clear rates, clear terms, no surprises." },
+      "community": { "title": "Community", "text": "We grow when the communities we serve grow." },
+      "innovation": { "title": "Innovation", "text": "We use technology to make finance faster and simpler." }
+    },
+    "readMore": "More about us"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered",
+    "description": "Everything you need to know before you apply.",
+    "viewAll": "See all questions",
+    "groups": {
+      "general": "Borrowing",
+      "repayment": "Repayment",
+      "application": "Applying"
+    },
+    "stillTitle": "Still have a question?",
+    "stillText": "Our team is happy to help by phone, WhatsApp or at a branch.",
+    "items": {
+      "howMuch": { "q": "How much can I borrow?", "a": "Loans range from {min} to {max}, depending on the product, your income or business cash flow, and your repayment history with us." },
+      "interest": { "q": "How is interest calculated?", "a": "Our loans start from {rate} interest per month. Your loan officer will show you the total cost (monthly installment, total interest and total repayment) before you sign. Use our calculator for an estimate." },
+      "approvalTime": { "q": "How long does approval take?", "a": "Once your documents are complete, most applications are assessed quickly, and approved funds are typically sent within {minHours}–{maxHours} hours." },
+      "collateral": { "q": "Do I need collateral?", "a": "Not always. Group loans use a group guarantee, salary loans use salary deduction, and with asset financing the asset itself can serve as security. Larger business loans may require collateral or a guarantor." },
+      "earlyRepayment": { "q": "Can I repay early?", "a": "Yes. Early repayment is welcome and can reduce the total interest you pay. Ask your loan officer for your payoff amount." },
+      "mobileMoney": { "q": "Which mobile money options do you accept?", "a": "We accept {methods}. You can also pay by bank deposit or at any branch." },
+      "missedPayment": { "q": "What if I miss a payment?", "a": "Contact us as soon as possible. We will work with you to find a solution. Missed payments may attract penalties and can affect your ability to borrow in future." },
+      "noBranch": { "q": "Can I apply without visiting a branch?", "a": "Yes. You can start your application online, by phone or on WhatsApp. A loan officer may need to verify your documents or visit your business." },
+      "schedule": { "q": "Can I choose weekly or monthly repayments?", "a": "Yes. Depending on the product, you can repay weekly or monthly. We'll agree a schedule that matches your income." },
+      "documents": { "q": "What documents do I need?", "a": "Everyone needs a valid ID (NIDA preferred), passport photos, a phone number and proof of residence. Each product has a few extra documents. See the requirements on our How to Apply page." },
+      "multipleLoans": { "q": "Can I have more than one loan?", "a": "In some cases, yes. This depends on your repayment capacity and history. Talk to your loan officer." },
+      "afterApply": { "q": "What happens after I apply online?", "a": "You'll receive a reference number. A loan officer will call you, usually within one working day, to discuss next steps and documents." }
+    }
+  },
+  "contactCta": {
+    "title": "Ready to grow? Visit us or call us today.",
+    "text": "Talk to a loan officer who understands your goals. We're here to help.",
+    "mapTitle": "Map showing the location of Jamii Microcredit head office",
+    "form": {
+      "title": "Request a call back",
+      "description": "Leave your details and we'll call you.",
+      "name": "Full name",
+      "phone": "Phone number",
+      "phonePlaceholder": "07XX XXX XXX",
+      "interest": "Loan of interest",
+      "interestPlaceholder": "Select a loan",
+      "general": "General enquiry",
+      "message": "Message",
+      "messagePlaceholder": "How can we help? (optional)",
+      "submit": "Send request",
+      "sending": "Sending…",
+      "success": "Thank you! We'll call you soon.",
+      "error": "Something went wrong. Please try again or call us."
+    }
+  },
+  "contactPage": {
+    "title": "We're here to help",
+    "description": "Call, WhatsApp, email or visit us. Our loan officers will answer your questions and guide your application.",
+    "branchesTitle": "Our branches",
+    "headOffice": "Head office",
+    "formTitle": "Send us a message"
+  },
+  "howToApplyPage": {
+    "title": "How to apply for a loan",
+    "description": "Everything you need to know: the steps, the documents and how you'll receive and repay your money.",
+    "ctaTitle": "Ready to start?",
+    "ctaText": "Apply online now, or check what your loan will cost first."
+  },
+  "about": {
+    "title": "Finance built for community",
+    "description": "\"Jamii\" means community. It is who we are and why we exist.",
+    "storyTitle": "Our story",
+    "story": [
+      "Jamii Microcredit was founded with a simple belief: hard-working Tanzanians deserve fair access to finance. Market vendors, bodaboda riders, teachers and savings groups all have ambitions, and the right loan at the right time can change everything.",
+      "Today we serve individuals, groups and businesses through branches and loan officers who live and work in the communities they serve. We combine the discipline of a licensed financial institution with the warmth of a neighbour.",
+      "[PLACEHOLDER: replace with Jamii's real founding story, founding year and milestones.]"
+    ],
+    "imageAlt": "Jamii loan officer meeting a women's savings group",
+    "licenceTitle": "Licensed and regulated",
+    "teamTitle": "Our leadership team",
+    "teamDescription": "Experienced professionals committed to responsible lending.",
+    "teamPlaceholder": "Team profiles coming soon",
+    "roles": {
+      "ceo": "Chief Executive Officer",
+      "cfo": "Head of Finance",
+      "credit": "Head of Credit",
+      "operations": "Head of Operations"
+    }
+  },
+  "apply": {
+    "title": "Apply for a loan",
+    "description": "It takes about 5 minutes. A loan officer will contact you to complete your application.",
+    "secure": "Your information is sent securely and used only to process your application.",
+    "progress": "Step {current} of {total}",
+    "steps": {
+      "loan": "Loan details",
+      "personal": "Personal details",
+      "work": "Employment / business",
+      "review": "Review & submit"
+    },
+    "fields": {
+      "loanType": "Loan type",
+      "loanTypePlaceholder": "Select a loan",
+      "amount": "Amount (TZS)",
+      "term": "Repayment period (months)",
+      "purpose": "Purpose of the loan",
+      "purposePlaceholder": "e.g. buy stock for my shop",
+      "fullName": "Full name",
+      "phone": "Phone number",
+      "phoneHint": "Format: 07XX XXX XXX or +255 7XX XXX XXX",
+      "email": "Email (optional)",
+      "nida": "NIDA number (optional)",
+      "nidaHint": "20 digits, as on your National ID",
+      "region": "Region",
+      "regionPlaceholder": "Select region",
+      "district": "District",
+      "employer": "Employer name",
+      "monthlySalary": "Monthly net salary (TZS)",
+      "groupName": "Group name",
+      "memberCount": "Number of members",
+      "businessType": "Type of business",
+      "businessTypePlaceholder": "e.g. retail shop, restaurant",
+      "monthlyRevenue": "Average monthly revenue (TZS)",
+      "assetDescription": "Asset to finance",
+      "assetDescriptionPlaceholder": "e.g. TVS motorcycle",
+      "assetPrice": "Asset price (TZS)",
+      "consentTerms": "I agree to the <terms>Terms & Conditions</terms> and the <privacy>Privacy Policy</privacy>.",
+      "consentContact": "I agree to be contacted by Jamii Microcredit by phone, SMS or WhatsApp about this application.",
+      "honeypot": "Leave this field empty"
+    },
+    "workTitle": {
+      "group": "About your group",
+      "salary": "About your employment",
+      "asset": "About the asset",
+      "business": "About your business"
+    },
+    "reviewTitle": "Check your details",
+    "reviewText": "Please confirm everything is correct before submitting.",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Continue",
+    "submit": "Submit application",
+    "submitting": "Submitting…",
+    "estimate": "Estimated monthly installment",
+    "notProvided": "Not provided",
+    "toast": {
+      "success": "Application received!",
+      "error": "We couldn't submit your application. Please try again or call us.",
+      "fixErrors": "Please fix the highlighted fields."
+    },
+    "success": {
+      "title": "Application received",
+      "text": "Thank you, {name}. Your application has been sent to our loan team.",
+      "reference": "Your reference number",
+      "referenceHint": "Keep this number. You'll need it when we contact you.",
+      "nextTitle": "What happens next",
+      "next": [
+        "A loan officer will call you, usually within one working day.",
+        "Prepare the documents listed for your loan type.",
+        "After assessment and approval, your money is sent to your bank or mobile money."
+      ],
+      "home": "Back to home",
+      "requirements": "View requirements"
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "loanType": "Please choose a loan type",
+    "amountMin": "Minimum amount is {min}",
+    "amountMax": "Maximum amount is {max}",
+    "termRange": "Choose between {min} and {max} months",
+    "nameMin": "Please enter your full name",
+    "phone": "Enter a valid Tanzanian number, e.g. 0712 345 678 or +255 712 345 678",
+    "email": "Enter a valid email address",
+    "nida": "NIDA number must be 20 digits",
+    "positive": "Enter an amount greater than zero",
+    "memberCount": "A group needs at least 5 members",
+    "consent": "You must agree to continue",
+    "tooLong": "This is too long"
+  },
+  "legal": {
+    "updated": "Last updated: {date}",
+    "placeholder": "PLACEHOLDER: This document is a draft and must be reviewed by a qualified lawyer before launch.",
+    "privacy": {
+      "sections": [
+        { "title": "1. Who we are", "body": "Jamii Microcredit (\"we\", \"us\") is a microfinance service provider in Tanzania. This policy explains how we handle your personal information when you use our website and services." },
+        { "title": "2. Information we collect", "body": "When you apply for a loan or contact us we may collect your name, phone number, email, National ID (NIDA) number, address, employment or business details and loan information." },
+        { "title": "3. How we use it", "body": "We use your information to process your application, assess creditworthiness, contact you about your loan, meet legal and regulatory obligations, and improve our services." },
+        { "title": "4. Sharing", "body": "We do not sell your information. We may share it with credit reference bureaus, regulators, and service providers who help us operate, as permitted by Tanzanian law." },
+        { "title": "5. Security & retention", "body": "We protect your information with appropriate technical and organisational measures and keep it only as long as necessary or required by law." },
+        { "title": "6. Your rights", "body": "You may request access to, correction of, or deletion of your personal information, subject to legal requirements, by contacting us." },
+        { "title": "7. Contact", "body": "For privacy questions, contact us using the details on our Contact page." }
+      ]
+    },
+    "terms": {
+      "sections": [
+        { "title": "1. About these terms", "body": "These terms govern your use of the Jamii Microcredit website. By using the site you agree to them." },
+        { "title": "2. Information only", "body": "Content on this website, including the loan calculator, is for general information. Calculator results are estimates and do not constitute a loan offer." },
+        { "title": "3. Loan applications", "body": "Submitting an application does not guarantee approval. All loans are subject to assessment, approval and a signed loan agreement, which will set out the binding terms." },
+        { "title": "4. Accuracy of information", "body": "You agree that the information you provide is true and complete. Providing false information may lead to rejection or legal action." },
+        { "title": "5. Liability", "body": "To the extent permitted by law, Jamii Microcredit is not liable for losses arising from use of this website." },
+        { "title": "6. Governing law", "body": "These terms are governed by the laws of the United Republic of Tanzania." }
+      ]
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "Sorry, we couldn't find the page you were looking for.",
+    "home": "Go to home page"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "Please try again. If the problem continues, call us.",
+    "retry": "Try again"
+  }
+}

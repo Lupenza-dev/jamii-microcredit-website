@@ -1,0 +1,624 @@
+{
+  "meta": {
+    "siteTitle": "Jamii Microcredit: Mikopo inayokua pamoja na jamii yako",
+    "siteDescription": "Taasisi ya fedha ndogo yenye leseni nchini Tanzania. Mikopo ya vikundi, mikopo ya haraka kwa waajiriwa, mikopo ya vifaa na mikopo ya biashara kuanzia riba ya 3.5% kwa mwezi. Idhini ya haraka, marejesho rahisi, hakuna gharama zilizofichwa.",
+    "pages": {
+      "loans": { "title": "Huduma za Mikopo", "description": "Linganisha mikopo ya Jamii Microcredit: mikopo ya vikundi, mikopo ya haraka kwa waajiriwa, mikopo ya vifaa na mikopo ya biashara, kuanzia 3.5% kwa mwezi." },
+      "howToApply": { "title": "Jinsi ya Kuomba", "description": "Hatua rahisi za kuomba mkopo wa Jamii Microcredit, nyaraka unazohitaji, na jinsi utoaji na marejesho ya mkopo yanavyofanyika." },
+      "about": { "title": "Kuhusu Sisi", "description": "Historia yetu, dira, dhamira na maadili yetu: taasisi ya fedha ndogo ya Kitanzania iliyojengwa kwa ajili ya jamii." },
+      "contact": { "title": "Wasiliana Nasi", "description": "Tupigie simu, tuandikie WhatsApp au tembelea tawi la Jamii Microcredit. Pata anwani, saa za kazi na ramani yetu." },
+      "apply": { "title": "Omba Mkopo", "description": "Omba mkopo wa Jamii Microcredit mtandaoni kwa dakika chache. Afisa mikopo atawasiliana nawe." },
+      "faq": { "title": "Maswali Yanayoulizwa Mara kwa Mara", "description": "Majibu kuhusu kiwango cha kukopa, riba, muda wa kuidhinishwa, dhamana, marejesho na pesa kwa simu." },
+      "privacy": { "title": "Sera ya Faragha", "description": "Jinsi Jamii Microcredit inavyokusanya, kutumia na kulinda taarifa zako binafsi." },
+      "terms": { "title": "Vigezo na Masharti", "description": "Vigezo na masharti ya kutumia tovuti na huduma za Jamii Microcredit." }
+    }
+  },
+  "common": {
+    "applyNow": "Omba Mkopo",
+    "learnMore": "Soma zaidi",
+    "learnMoreAbout": "Soma zaidi kuhusu {name}",
+    "calculateLoan": "Kokotoa Mkopo Wako",
+    "callUs": "Tupigie",
+    "callNow": "Piga sasa",
+    "whatsapp": "WhatsApp",
+    "chatOnWhatsapp": "Tuandikie WhatsApp",
+    "skipToContent": "Ruka hadi maudhui makuu",
+    "fromRate": "Kuanzia {rate} kwa mwezi",
+    "perMonth": "kwa mwezi",
+    "months": "{count, plural, one {mwezi #} other {miezi #}}",
+    "upTo": "Hadi {value}",
+    "getDirections": "Pata maelekezo",
+    "viewAllLoans": "Tazama mikopo yote",
+    "home": "Nyumbani",
+    "openMenu": "Fungua menyu",
+    "closeMenu": "Funga menyu",
+    "email": "Barua pepe",
+    "phone": "Simu",
+    "address": "Anwani",
+    "hours": "Saa za kazi",
+    "breadcrumb": "Njia ya ukurasa"
+  },
+  "hours": {
+    "weekdays": "Jumatatu – Ijumaa",
+    "saturday": "Jumamosi",
+    "sunday": "Jumapili",
+    "closed": "Tumefunga",
+    "short": "Jtt–Ijm {weekdays} · Jmm {saturday}"
+  },
+  "nav": {
+    "label": "Menyu kuu",
+    "home": "Nyumbani",
+    "loans": "Mikopo",
+    "allLoans": "Mikopo yote",
+    "allLoansText": "Linganisha mikopo yote kwa pamoja",
+    "howToApply": "Jinsi ya Kuomba",
+    "about": "Kuhusu Sisi",
+    "contact": "Wasiliana Nasi",
+    "faq": "Maswali"
+  },
+  "theme": {
+    "label": "Badilisha mwonekano",
+    "title": "Mwonekano",
+    "light": "Mwanga",
+    "dark": "Giza",
+    "system": "Mfumo"
+  },
+  "language": {
+    "label": "Badilisha lugha",
+    "title": "Lugha",
+    "en": "English",
+    "sw": "Kiswahili"
+  },
+  "footer": {
+    "description": "Mikopo inayofikika, nafuu na yenye uwajibikaji kwa watu binafsi, vikundi na biashara kote Tanzania.",
+    "licence": "Imepewa leseni na Benki Kuu ya Tanzania kama Mtoa Huduma Ndogo za Fedha Daraja la Pili. Leseni Na. {licence}",
+    "loans": "Mikopo",
+    "company": "Kampuni",
+    "support": "Msaada",
+    "contact": "Mawasiliano",
+    "privacy": "Sera ya Faragha",
+    "terms": "Vigezo na Masharti",
+    "rights": "© {year} {name}. Haki zote zimehifadhiwa.",
+    "followUs": "Tufuatilie",
+    "social": {
+      "facebook": "Jamii Microcredit kwenye Facebook",
+      "instagram": "Jamii Microcredit kwenye Instagram",
+      "x": "Jamii Microcredit kwenye X",
+      "linkedin": "Jamii Microcredit kwenye LinkedIn"
+    }
+  },
+  "whatsapp": {
+    "prefill": "Habari Jamii Microcredit, ningependa kupata maelezo zaidi kuhusu mikopo yenu.",
+    "button": "Tuandikie kwenye WhatsApp"
+  },
+  "mobileBar": {
+    "label": "Huduma za haraka",
+    "call": "Piga simu",
+    "whatsapp": "WhatsApp",
+    "apply": "Omba"
+  },
+  "hero": {
+    "eyebrow": "Taasisi ya fedha ndogo yenye leseni · Tanzania",
+    "title": "Mikopo inayokua pamoja nawe na jamii yako.",
+    "subtitle": "Idhini ya haraka, marejesho rahisi na bei iliyo wazi, kwa watu binafsi, vikundi na biashara kote Tanzania.",
+    "rateBadge": "Mikopo kuanzia riba ya {rate} kwa mwezi",
+    "trust": {
+      "licensed": "Tuna leseni",
+      "fast": "Utoaji wa haraka",
+      "noHidden": "Hakuna gharama zilizofichwa",
+      "local": "Matawi karibu nawe"
+    },
+    "imageAlt": "Mfanyabiashara mdogo wa Kitanzania akiwa amesimama kwa fahari mbele ya biashara yake",
+    "card": {
+      "title": "Muhtasari wa mkopo",
+      "product": "Mkopo wa Biashara",
+      "amount": "Kiasi",
+      "term": "Muda",
+      "monthly": "Rejesho la mwezi",
+      "status": "Umeidhinishwa",
+      "rate": "Riba",
+      "disbursed": "Umetumwa M-Pesa"
+    }
+  },
+  "stats": {
+    "label": "Jamii Microcredit kwa takwimu",
+    "customers": "Wateja tuliowahudumia",
+    "disbursed": "Mikopo iliyotolewa",
+    "branches": "Matawi",
+    "years": "Miaka ya huduma"
+  },
+  "loans": {
+    "eyebrow": "Mikopo yetu",
+    "title": "Mkopo kwa kila hatua ya ukuaji",
+    "description": "Huduma nne zilizobuniwa kulingana na jinsi Watanzania wanavyopata kipato, kuweka akiba na kujenga, zote kwa riba ileile iliyo wazi.",
+    "items": {
+      "group": {
+        "title": "Mikopo ya Vikundi",
+        "short": "Kwa VICOBA, vikundi vya wanawake na vijana. Dhamana ya kikundi badala ya dhamana nzito.",
+        "tagline": "Kueni pamoja. Kopeni kwa nguvu ya kikundi chenu.",
+        "description": "Mikopo ya vikundi inawawezesha vikundi vya kijamii vilivyosajiliwa, VICOBA, na vikundi vya wanawake na vijana kupata mtaji kwa kutumia dhamana ya kikundi badala ya dhamana nzito. Wanachama husaidiana, na marejesho hupangwa kulingana na vikao vya kikundi vya kila wiki au kila mwezi.",
+        "highlights": ["Dhamana ya kikundi, bila dhamana nzito", "Marejesho ya kila wiki au kila mwezi", "Kwa VICOBA, vikundi vya wanawake na vijana"],
+        "features": [
+          "Dhamana ya kikundi inachukua nafasi ya dhamana nzito",
+          "Marejesho ya kila wiki au mwezi kulingana na vikao vyenu",
+          "Msaada wa afisa mikopo na mafunzo ya elimu ya fedha",
+          "Mikopo inayofuata yenye kiwango kikubwa zaidi kwa marejesho mazuri",
+          "Rejesha kwa pesa ya simu, benki au tawini"
+        ],
+        "whoFor": [
+          "VICOBA na vikundi vya akiba vilivyosajiliwa",
+          "Vikundi vya wanawake na vikundi vya vijana",
+          "Vikundi vya kijamii vya wanachama 5 au zaidi wenye biashara ndogo"
+        ],
+        "faq": [
+          { "q": "Kikundi kinahitaji wanachama wangapi?", "a": "Kwa kawaida kikundi kinahitaji angalau wanachama 5 hai. Afisa mikopo atathibitisha sharti kamili kwa eneo lenu." },
+          { "q": "Itakuwaje mwanachama mmoja akishindwa kulipa?", "a": "Chini ya dhamana ya kikundi, wanachama wanakubaliana kusaidiana. Wasiliana nasi mapema. Tutashirikiana na kikundi kutafuta suluhisho." },
+          { "q": "Je, kikundi chetu kinahitaji kusajiliwa?", "a": "Ndiyo. Tunahitaji cheti cha usajili au katiba ya kikundi, pamoja na muhtasari wa kikao kilichoidhinisha mkopo." }
+        ]
+      },
+      "salary": {
+        "title": "Mikopo ya Haraka kwa Waajiriwa",
+        "short": "Kwa waajiriwa wenye mshahara. Nyaraka chache na marejesho kupitia makato ya mshahara.",
+        "tagline": "Pesa ya haraka kwa waajiriwa, inayorejeshwa moja kwa moja kutoka kwenye mshahara wako.",
+        "description": "Mikopo ya haraka kwa waajiriwa ni kwa watumishi wa kudumu na wa mkataba wa serikali na waajiri binafsi walioidhinishwa. Nyaraka ni chache, huduma ni ya haraka, na marejesho hufanyika kupitia makato ya mshahara (check-off ya mwajiri), hivyo hutachelewa kulipa.",
+        "highlights": ["Nyaraka chache", "Huduma ya haraka", "Marejesho kwa makato ya mshahara"],
+        "features": [
+          "Nyaraka chache: hati za mshahara, kitambulisho na barua ya mwajiri",
+          "Huduma ya haraka baada ya nyaraka kukamilika",
+          "Marejesho ya moja kwa moja kupitia check-off ya mwajiri",
+          "Muda wa marejesho hadi miezi 36",
+          "Nyongeza ya mkopo (top-up) inapatikana"
+        ],
+        "whoFor": [
+          "Watumishi wa serikali",
+          "Waajiriwa wa makampuni binafsi yaliyoidhinishwa",
+          "Wafanyakazi wa kudumu au wenye mikataba ya muda mrefu"
+        ],
+        "faq": [
+          { "q": "Je, mwajiri wangu anahitaji kushirikiana na Jamii?", "a": "Makato ya mshahara hufanya kazi vizuri zaidi pale mwajiri wako ana makubaliano ya check-off nasi. Kama hana, tunaweza kujadili njia nyingine za marejesho." },
+          { "q": "Ninaweza kukopa kiasi gani?", "a": "Kiasi kinategemea mshahara wako halisi na kiasi ambacho tayari kinakatwa kwa ajili ya makato mengine. Afisa mikopo atathibitisha kiwango chako." },
+          { "q": "Je, naweza kupata nyongeza ya mkopo?", "a": "Ndiyo. Baada ya kipindi cha marejesho mazuri unaweza kustahili nyongeza (top-up) kwenye mkopo wako uliopo." }
+        ]
+      },
+      "asset": {
+        "title": "Mikopo ya Vifaa na Mali",
+        "short": "Nunua bodaboda, bajaji, vifaa au mali za nyumbani. Mali yenyewe inaweza kuwa dhamana.",
+        "tagline": "Miliki vifaa vinavyokuingizia kipato.",
+        "description": "Mikopo ya vifaa na mali inakusaidia kununua pikipiki (bodaboda), bajaji, vifaa, mashine au mali za nyumbani unazohitaji. Mali yenyewe inaweza kutumika kama dhamana, hivyo unaanza kupata kipato kupitia mali hiyo huku ukirejesha mkopo.",
+        "highlights": ["Bodaboda, bajaji na vifaa", "Mali yenyewe inaweza kuwa dhamana", "Pata kipato huku ukirejesha"],
+        "features": [
+          "Mkopo wa pikipiki, bajaji, mashine na vifaa",
+          "Mali yenyewe inaweza kutumika kama dhamana",
+          "Malipo hupelekwa moja kwa moja kwa wauzaji walioidhinishwa",
+          "Machaguo rahisi ya malipo ya awali",
+          "Muda wa marejesho hadi miezi 24"
+        ],
+        "whoFor": [
+          "Madereva wa bodaboda na bajaji wanaotaka kumiliki vyombo vyao",
+          "Mafundi na wazalishaji wadogo wanaohitaji vifaa",
+          "Familia zinazonunua mali za kudumu"
+        ],
+        "faq": [
+          { "q": "Je, naweza kuchagua muuzaji wangu mwenyewe?", "a": "Ndiyo, ilimradi muuzaji anaweza kutoa ankara ya awali (proforma) na anakidhi vigezo vyetu vya msingi. Mara nyingi tunamlipa muuzaji moja kwa moja." },
+          { "q": "Je, malipo ya awali yanahitajika?", "a": "Baadhi ya mali zinahitaji malipo ya awali. Kiasi kinategemea aina ya mali na tathmini yako." },
+          { "q": "Mali ni ya nani wakati wa mkopo?", "a": "Unaanza kutumia mali tangu siku ya kwanza. Inabaki kuwa dhamana hadi mkopo utakapolipwa wote." }
+        ]
+      },
+      "business": {
+        "title": "Mikopo ya Biashara",
+        "short": "Mtaji wa kuendesha na kupanua biashara kwa wajasiriamali na biashara ndogo na za kati, kulingana na mzunguko wa fedha.",
+        "tagline": "Ongeza bidhaa, panua na kuza biashara yako.",
+        "description": "Mikopo ya biashara inawapa wajasiriamali na biashara ndogo na za kati mtaji wa kununua bidhaa, kupanua eneo la biashara au kuchukua oda kubwa zaidi. Masharti ni rahisi na yanategemea mzunguko wa fedha wa biashara yako, hivyo marejesho yanaendana na jinsi biashara yako inavyopata kipato.",
+        "highlights": ["Mtaji wa kuendesha na kupanua", "Masharti kulingana na mzunguko wa fedha", "Kwa wajasiriamali na SMEs"],
+        "features": [
+          "Mtaji wa kununulia bidhaa na stoo",
+          "Mkopo wa kupanua eneo la biashara na vifaa",
+          "Mpango wa marejesho kulingana na mzunguko wa fedha zako",
+          "Afisa mikopo maalum anayetembelea biashara yako",
+          "Mikopo inayofuata yenye kiwango kikubwa zaidi"
+        ],
+        "whoFor": [
+          "Wenye maduka, wafanyabiashara na wachuuzi wa sokoni",
+          "Biashara ndogo na za kati (SMEs)",
+          "Wajasiriamali wenye biashara inayoendelea"
+        ],
+        "faq": [
+          { "q": "Biashara yangu inapaswa kuwa imefanya kazi kwa muda gani?", "a": "Kwa kawaida tunaomba biashara iwe imefanya kazi kwa angalau miezi 6. Afisa mikopo atathibitisha." },
+          { "q": "Je, ninahitaji dhamana?", "a": "Inategemea kiasi. Mikopo midogo inaweza kuhitaji dhamana kidogo au bila dhamana; mikopo mikubwa inaweza kuhitaji dhamana kama mali au mdhamini." },
+          { "q": "Je, mtatembelea biashara yangu?", "a": "Ndiyo. Afisa mikopo atatembelea ili kuielewa biashara yako na kukubaliana nawe mpango wa marejesho unaoendana na mzunguko wa fedha zako." }
+        ]
+      }
+    }
+  },
+  "loanDetail": {
+    "whoFor": "Mkopo huu ni kwa ajili ya nani",
+    "features": "Sifa kuu",
+    "requirements": "Utakachohitaji",
+    "requirementsAll": "Pamoja na nyaraka zinazohitajika kwa mikopo yote:",
+    "exampleTitle": "Mfano wa hesabu",
+    "exampleText": "Ukikopa {amount} kwa {months} kwa riba ya {rate} kwa mwezi:",
+    "exampleCta": "Jaribu kiasi chako mwenyewe",
+    "faq": "Maswali kuhusu {name}",
+    "ctaTitle": "Uko tayari kuanza na {name}?",
+    "ctaText": "Omba mtandaoni kwa dakika chache, au zungumza na afisa mikopo kwa simu au WhatsApp.",
+    "otherLoans": "Mikopo mingine",
+    "maxAmount": "Kiasi cha juu",
+    "maxTerm": "Muda wa juu",
+    "rate": "Riba"
+  },
+  "loansPage": {
+    "title": "Huduma za mikopo",
+    "description": "Kila mkopo wa Jamii unakuja na riba ileile iliyo wazi, bila gharama zilizofichwa, na afisa mikopo anayeifahamu jamii yako.",
+    "compareTitle": "Linganisha kwa haraka",
+    "product": "Huduma",
+    "bestFor": "Inafaa zaidi kwa",
+    "bestForValues": {
+      "group": "Vikundi vya kijamii na vya akiba",
+      "salary": "Waajiriwa wenye mshahara",
+      "asset": "Kununua vyombo vya usafiri na vifaa",
+      "business": "Wajasiriamali na wafanyabiashara"
+    }
+  },
+  "calculator": {
+    "eyebrow": "Kikokotoo cha mkopo",
+    "title": "Jua gharama ya mkopo wako",
+    "description": "Sogeza vitelezi ili kukadiria rejesho lako la mwezi. Hakuna usajili, hakuna wajibu.",
+    "loanType": "Aina ya mkopo",
+    "amount": "Kiasi cha mkopo (TZS)",
+    "amountInput": "Kiasi cha mkopo kwa shilingi za Kitanzania",
+    "term": "Muda wa marejesho",
+    "results": "Makadirio yako",
+    "monthly": "Rejesho la kila mwezi",
+    "totalInterest": "Jumla ya riba",
+    "totalRepayment": "Jumla ya marejesho",
+    "principal": "Kiasi ulichokopa",
+    "rate": "Riba",
+    "rateValue": "{rate} kwa mwezi",
+    "method": "Njia",
+    "methods": {
+      "flat": "Riba ya kawaida (flat)",
+      "reducing": "Riba kwenye salio linalopungua"
+    },
+    "breakdown": "Mgawanyo",
+    "principalShare": "Mkopo halisi",
+    "interestShare": "Riba",
+    "disclaimer": "Haya ni makadirio tu. Masharti ya mwisho yanategemea tathmini na idhini.",
+    "cta": "Omba mkopo huu"
+  },
+  "howToApply": {
+    "eyebrow": "Jinsi ya kuomba",
+    "title": "Hatua tano rahisi kupata mkopo wako",
+    "description": "Kuanzia kuchagua mkopo hadi kupokea pesa zako, tunarahisisha kila hatua na kukujulisha kila wakati.",
+    "steps": {
+      "choose": { "title": "Chagua mkopo wako", "text": "Chagua huduma inayokufaa: ya kikundi, ya mshahara, ya vifaa au ya biashara." },
+      "prepare": { "title": "Andaa nyaraka", "text": "Kusanya kitambulisho chako na nyaraka zinazohitajika kwa aina ya mkopo wako." },
+      "apply": { "title": "Omba", "text": "Omba mtandaoni, kwa simu, kwa WhatsApp au katika tawi letu lolote." },
+      "assessment": { "title": "Tathmini na idhini", "text": "Afisa mikopo anapitia maombi yako haraka na kuwasiliana nawe." },
+      "receive": { "title": "Pokea pesa zako", "text": "Pesa hutumwa kwenye akaunti yako ya benki au ya pesa kwa simu." }
+    },
+    "waysTitle": "Njia tatu za kuomba",
+    "ways": {
+      "online": { "title": "Omba mtandaoni", "text": "Jaza fomu fupi kupitia simu yako. Inachukua takriban dakika 5.", "cta": "Anza maombi" },
+      "call": { "title": "Tupigie simu", "text": "Zungumza na afisa mikopo atakayekuongoza kila hatua.", "cta": "Piga {phone}" },
+      "branch": { "title": "Tembelea tawi", "text": "Tukutane ana kwa ana katika moja ya matawi yetu yaliyo karibu nawe.", "cta": "Tafuta tawi" }
+    }
+  },
+  "requirements": {
+    "eyebrow": "Mahitaji",
+    "title": "Unachohitaji ili kuomba",
+    "description": "Andaa nyaraka hizi ili kuharakisha maombi yako. Chagua aina ya mkopo kuona orodha kamili.",
+    "tabsLabel": "Aina ya mkopo",
+    "tabs": {
+      "all": "Mikopo yote",
+      "salary": "Mikopo ya mshahara",
+      "group": "Mikopo ya vikundi",
+      "business": "Mikopo ya biashara",
+      "asset": "Mikopo ya vifaa"
+    },
+    "allNote": "Zinahitajika kwa kila mkopo, pamoja na nyaraka maalum za huduma husika.",
+    "note": "Afisa mikopo anaweza kuomba nyaraka za ziada kulingana na tathmini yako.",
+    "items": {
+      "nida": "Kitambulisho cha Taifa (NIDA) au kitambulisho kingine halali",
+      "photos": "Picha mbili za pasipoti za hivi karibuni",
+      "phone": "Namba ya simu inayotumika (iliyosajiliwa kwa jina lako)",
+      "address": "Uthibitisho wa makazi au barua ya utambulisho kutoka Serikali ya Mtaa",
+      "employerLetter": "Barua ya utambulisho kutoka kwa mwajiri",
+      "payslips": "Hati zako za mshahara za miezi 3 iliyopita",
+      "bankStatement": "Taarifa ya benki ya miezi 3–6 iliyopita",
+      "employmentContract": "Mkataba wa ajira au kitambulisho cha kazi",
+      "groupCertificate": "Cheti cha usajili au katiba ya kikundi",
+      "memberList": "Orodha ya wanachama pamoja na mawasiliano yao",
+      "minutes": "Muhtasari wa kikao cha kikundi kilichoidhinisha mkopo",
+      "memberIds": "Nakala za vitambulisho vya wanachama",
+      "businessLicence": "Leseni ya biashara",
+      "tin": "Namba ya Utambulisho wa Mlipakodi (TIN)",
+      "businessStatements": "Taarifa za benki au za pesa kwa simu za biashara",
+      "businessLocation": "Maelezo ya mahali biashara ilipo",
+      "collateral": "Maelezo ya dhamana, inapohitajika",
+      "proforma": "Ankara ya awali (proforma) au nukuu ya bei ya mali",
+      "assetId": "Kitambulisho halali cha mwombaji",
+      "guarantor": "Taarifa za mdhamini",
+      "downPayment": "Malipo ya awali, inapohitajika"
+    }
+  },
+  "disbursement": {
+    "eyebrow": "Utoaji na marejesho",
+    "title": "Kupokea pesa zako, na kuzirejesha",
+    "description": "Njia zilizo wazi na rahisi mwanzo hadi mwisho wa mkopo wako.",
+    "disbursementTitle": "Utoaji wa Mkopo",
+    "disbursementText": "Mkopo wako ukishaidhinishwa, tunatuma pesa moja kwa moja kwenye akaunti yako ya benki au ya pesa kwa simu.",
+    "timeline": "Kwa kawaida ndani ya saa {min}–{max} baada ya idhini",
+    "channels": "Pokea pesa kupitia",
+    "bankTransfer": "Uhamisho wa benki",
+    "repaymentTitle": "Marejesho",
+    "repaymentText": "Chagua njia ya marejesho inayokufaa, kwa ratiba ya kila wiki au kila mwezi.",
+    "options": {
+      "mobile": "Pesa kwa simu",
+      "bank": "Kuweka benki",
+      "salary": "Makato ya mshahara (mikopo ya mshahara)",
+      "branch": "Katika tawi lolote"
+    },
+    "schedules": "Ratiba za kila wiki au kila mwezi",
+    "early": "Kulipa mapema kunakaribishwa. Maliza mkopo wako mapema na uokoe kwenye riba.",
+    "payDetails": "Maelezo ya malipo",
+    "lipaNamba": "Lipa Namba",
+    "bank": "Benki",
+    "account": "Namba ya akaunti",
+    "detailsPending": "Maelezo ya malipo yatatolewa na afisa mikopo wako."
+  },
+  "why": {
+    "eyebrow": "Kwa nini Jamii",
+    "title": "Uaminifu wa kibenki, ukarimu wa kijamii",
+    "description": "Sisi ni taasisi yenye leseni ambayo haisahau inamhudumia nani.",
+    "items": {
+      "pricing": { "title": "Bei iliyo wazi", "text": "{rate} kwa mwezi, inaelezwa mapema. Hakuna gharama zilizofichwa, kamwe." },
+      "fast": { "title": "Idhini ya haraka", "text": "Tathmini na maamuzi ya haraka, ili usikose fursa." },
+      "flexible": { "title": "Marejesho rahisi", "text": "Mipango ya kila wiki au mwezi, kwa pesa ya simu, benki au makato ya mshahara." },
+      "local": { "title": "Wa karibu na wa kijamii", "text": "Tumejikita katika jamii za Kitanzania, na matawi karibu nawe." },
+      "secure": { "title": "Salama na wenye leseni", "text": "Tumepewa leseni na Benki Kuu ya Tanzania. Taarifa zako zinalindwa." },
+      "friendly": { "title": "Maafisa mikopo wakarimu", "text": "Watu halisi wanaozungumza lugha yako na kuielewa biashara yako." }
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Simulizi za wateja",
+    "title": "Tunakua pamoja na wateja wetu",
+    "description": "Sikia kutoka kwa watu na vikundi tunavyofanya nao kazi.",
+    "sampleNotice": "Shuhuda hizi ni mifano kwa ajili ya muundo tu. Simulizi halisi za wateja zinakuja hivi karibuni.",
+    "sampleBadge": "Mfano",
+    "previous": "Ushuhuda uliotangulia",
+    "next": "Ushuhuda unaofuata",
+    "rating": "Alama {rating} kati ya 5",
+    "items": {
+      "t1": { "occupation": "Mama Lishe", "quote": "Kwa mkopo wa biashara nilinunua jiko kubwa na kuongeza bidhaa. Sasa nahudumia wateja mara mbili zaidi kila siku." },
+      "t2": { "occupation": "Dereva wa bodaboda", "quote": "Zamani nilikuwa nakodi pikipiki. Kupitia mkopo wa vifaa sasa naimiliki, na marejesho yanaendana na kipato changu cha wiki." },
+      "t3": { "occupation": "Kikundi cha akiba cha wanawake", "quote": "Mkopo wa kikundi uliwasaidia wanachama kumi na wawili kupanua biashara zao ndogo. Afisa mikopo huhudhuria vikao vyetu na kutuongoza." },
+      "t4": { "occupation": "Mwalimu", "quote": "Mkopo wa mshahara ulikuwa wa haraka na nyaraka zilikuwa rahisi. Marejesho yanakatwa moja kwa moja kwenye mshahara, hivyo sina wasiwasi." },
+      "t5": { "occupation": "Mmiliki wa duka la vifaa vya ujenzi", "quote": "Jamii walielewa mzunguko wa fedha zangu na wakanipa mpango wa marejesho unaoendana na misimu yangu ya mauzo mengi na machache." }
+    }
+  },
+  "vision": {
+    "eyebrow": "Sisi ni nani",
+    "title": "Huduma za fedha zenye lengo kwa Tanzania",
+    "visionTitle": "Dira yetu",
+    "vision": "Kuwa mshirika wa fedha ndogo anayeaminika zaidi, akiziwezesha jamii za Kitanzania kufikia uhuru wa kifedha.",
+    "missionTitle": "Dhamira yetu",
+    "mission": "Kutoa huduma za fedha zinazofikika, nafuu na zenye uwajibikaji kwa watu binafsi, vikundi na biashara, kwa uadilifu na kujitoa kikamilifu kwa ukuaji wa wateja wetu.",
+    "valuesTitle": "Maadili yetu ya msingi",
+    "values": {
+      "integrity": { "title": "Uadilifu", "text": "Tunatenda tunachosema, na tunasema ukweli." },
+      "customer": { "title": "Kumjali mteja", "text": "Kila huduma inaanzia kwenye mahitaji halisi ya wateja wetu." },
+      "transparency": { "title": "Uwazi", "text": "Riba wazi, masharti wazi, hakuna mshangao." },
+      "community": { "title": "Jamii", "text": "Tunakua pale jamii tunazozihudumia zinapokua." },
+      "innovation": { "title": "Ubunifu", "text": "Tunatumia teknolojia kufanya huduma za fedha kuwa za haraka na rahisi." }
+    },
+    "readMore": "Zaidi kuhusu sisi"
+  },
+  "faq": {
+    "eyebrow": "Maswali",
+    "title": "Maswali yako, majibu yetu",
+    "description": "Kila unachohitaji kujua kabla ya kuomba.",
+    "viewAll": "Tazama maswali yote",
+    "groups": {
+      "general": "Kukopa",
+      "repayment": "Marejesho",
+      "application": "Kuomba"
+    },
+    "stillTitle": "Bado una swali?",
+    "stillText": "Timu yetu iko tayari kukusaidia kwa simu, WhatsApp au tawini.",
+    "items": {
+      "howMuch": { "q": "Ninaweza kukopa kiasi gani?", "a": "Mikopo ni kuanzia {min} hadi {max}, kulingana na huduma, kipato chako au mzunguko wa fedha wa biashara yako, na historia yako ya marejesho kwetu." },
+      "interest": { "q": "Riba inakokotolewaje?", "a": "Mikopo yetu inaanzia riba ya {rate} kwa mwezi. Afisa mikopo atakuonyesha gharama kamili (rejesho la mwezi, jumla ya riba na jumla ya marejesho) kabla hujasaini. Tumia kikokotoo chetu kupata makadirio." },
+      "approvalTime": { "q": "Idhini inachukua muda gani?", "a": "Nyaraka zako zikikamilika, maombi mengi hufanyiwa tathmini haraka, na pesa za mkopo ulioidhinishwa kwa kawaida hutumwa ndani ya saa {minHours}–{maxHours}." },
+      "collateral": { "q": "Je, ninahitaji dhamana?", "a": "Si mara zote. Mikopo ya vikundi hutumia dhamana ya kikundi, mikopo ya mshahara hutumia makato ya mshahara, na kwenye mikopo ya vifaa mali yenyewe inaweza kuwa dhamana. Mikopo mikubwa ya biashara inaweza kuhitaji dhamana au mdhamini." },
+      "earlyRepayment": { "q": "Je, naweza kulipa mapema?", "a": "Ndiyo. Kulipa mapema kunakaribishwa na kunaweza kupunguza jumla ya riba unayolipa. Muulize afisa mikopo kiasi cha kumaliza mkopo wako." },
+      "mobileMoney": { "q": "Mnapokea pesa kwa simu za mitandao gani?", "a": "Tunapokea {methods}. Unaweza pia kulipa kwa kuweka benki au katika tawi lolote." },
+      "missedPayment": { "q": "Itakuwaje nikichelewa rejesho?", "a": "Wasiliana nasi mapema iwezekanavyo. Tutashirikiana nawe kutafuta suluhisho. Kuchelewa kulipa kunaweza kusababisha adhabu na kuathiri uwezo wako wa kukopa siku zijazo." },
+      "noBranch": { "q": "Je, naweza kuomba bila kufika tawini?", "a": "Ndiyo. Unaweza kuanza maombi yako mtandaoni, kwa simu au kwa WhatsApp. Afisa mikopo anaweza kuhitaji kuhakiki nyaraka zako au kutembelea biashara yako." },
+      "schedule": { "q": "Je, naweza kuchagua marejesho ya kila wiki au kila mwezi?", "a": "Ndiyo. Kulingana na huduma, unaweza kurejesha kila wiki au kila mwezi. Tutakubaliana ratiba inayoendana na kipato chako." },
+      "documents": { "q": "Ninahitaji nyaraka gani?", "a": "Kila mtu anahitaji kitambulisho halali (NIDA inapendelewa), picha za pasipoti, namba ya simu na uthibitisho wa makazi. Kila huduma ina nyaraka chache za ziada. Tazama mahitaji kwenye ukurasa wa Jinsi ya Kuomba." },
+      "multipleLoans": { "q": "Je, naweza kuwa na mkopo zaidi ya mmoja?", "a": "Wakati mwingine, ndiyo. Inategemea uwezo wako wa kurejesha na historia yako. Zungumza na afisa mikopo wako." },
+      "afterApply": { "q": "Nini kinafuata baada ya kuomba mtandaoni?", "a": "Utapokea namba ya kumbukumbu. Afisa mikopo atakupigia, kwa kawaida ndani ya siku moja ya kazi, kujadili hatua zinazofuata na nyaraka." }
+    }
+  },
+  "contactCta": {
+    "title": "Uko tayari kukua? Tutembelee au tupigie leo.",
+    "text": "Zungumza na afisa mikopo anayeelewa malengo yako. Tuko hapa kukusaidia.",
+    "mapTitle": "Ramani inayoonyesha ofisi kuu ya Jamii Microcredit",
+    "form": {
+      "title": "Omba tukupigie",
+      "description": "Acha taarifa zako na tutakupigia.",
+      "name": "Jina kamili",
+      "phone": "Namba ya simu",
+      "phonePlaceholder": "07XX XXX XXX",
+      "interest": "Mkopo unaoupenda",
+      "interestPlaceholder": "Chagua mkopo",
+      "general": "Maulizo ya jumla",
+      "message": "Ujumbe",
+      "messagePlaceholder": "Tukusaidie vipi? (si lazima)",
+      "submit": "Tuma ombi",
+      "sending": "Inatuma…",
+      "success": "Asante! Tutakupigia hivi karibuni.",
+      "error": "Kuna hitilafu. Tafadhali jaribu tena au tupigie simu."
+    }
+  },
+  "contactPage": {
+    "title": "Tuko hapa kukusaidia",
+    "description": "Tupigie simu, tuandikie WhatsApp au barua pepe, au tutembelee. Maafisa mikopo wetu watajibu maswali yako na kukuongoza katika maombi.",
+    "branchesTitle": "Matawi yetu",
+    "headOffice": "Ofisi kuu",
+    "formTitle": "Tutumie ujumbe"
+  },
+  "howToApplyPage": {
+    "title": "Jinsi ya kuomba mkopo",
+    "description": "Kila unachohitaji kujua: hatua, nyaraka, na jinsi utakavyopokea na kurejesha pesa zako.",
+    "ctaTitle": "Uko tayari kuanza?",
+    "ctaText": "Omba mtandaoni sasa, au angalia kwanza gharama ya mkopo wako."
+  },
+  "about": {
+    "title": "Huduma za fedha zilizojengwa kwa ajili ya jamii",
+    "description": "\"Jamii\" ndivyo tulivyo, na ndiyo sababu ya kuwepo kwetu.",
+    "storyTitle": "Historia yetu",
+    "story": [
+      "Jamii Microcredit ilianzishwa kwa imani moja rahisi: Watanzania wachapakazi wanastahili kupata huduma za fedha kwa haki. Wachuuzi wa sokoni, madereva wa bodaboda, walimu na vikundi vya akiba wote wana ndoto, na mkopo sahihi kwa wakati sahihi unaweza kubadilisha kila kitu.",
+      "Leo tunahudumia watu binafsi, vikundi na biashara kupitia matawi na maafisa mikopo wanaoishi na kufanya kazi katika jamii wanazozihudumia. Tunaunganisha nidhamu ya taasisi ya fedha yenye leseni na ukarimu wa jirani.",
+      "[KISHIKA NAFASI: weka historia halisi ya kuanzishwa kwa Jamii, mwaka wa kuanzishwa na mafanikio makuu.]"
+    ],
+    "imageAlt": "Afisa mikopo wa Jamii akikutana na kikundi cha akiba cha wanawake",
+    "licenceTitle": "Tuna leseni na tunasimamiwa",
+    "teamTitle": "Timu yetu ya uongozi",
+    "teamDescription": "Wataalamu wenye uzoefu waliojitoa kwa ukopeshaji wenye uwajibikaji.",
+    "teamPlaceholder": "Wasifu wa timu unakuja hivi karibuni",
+    "roles": {
+      "ceo": "Afisa Mtendaji Mkuu",
+      "cfo": "Mkuu wa Fedha",
+      "credit": "Mkuu wa Mikopo",
+      "operations": "Mkuu wa Uendeshaji"
+    }
+  },
+  "apply": {
+    "title": "Omba mkopo",
+    "description": "Inachukua takriban dakika 5. Afisa mikopo atawasiliana nawe kukamilisha maombi yako.",
+    "secure": "Taarifa zako zinatumwa kwa usalama na zinatumika tu kushughulikia maombi yako.",
+    "progress": "Hatua {current} kati ya {total}",
+    "steps": {
+      "loan": "Taarifa za mkopo",
+      "personal": "Taarifa binafsi",
+      "work": "Ajira / biashara",
+      "review": "Hakiki na tuma"
+    },
+    "fields": {
+      "loanType": "Aina ya mkopo",
+      "loanTypePlaceholder": "Chagua mkopo",
+      "amount": "Kiasi (TZS)",
+      "term": "Muda wa marejesho (miezi)",
+      "purpose": "Madhumuni ya mkopo",
+      "purposePlaceholder": "mf. kununua bidhaa za duka langu",
+      "fullName": "Jina kamili",
+      "phone": "Namba ya simu",
+      "phoneHint": "Mfumo: 07XX XXX XXX au +255 7XX XXX XXX",
+      "email": "Barua pepe (si lazima)",
+      "nida": "Namba ya NIDA (si lazima)",
+      "nidaHint": "Tarakimu 20, kama zilivyo kwenye Kitambulisho cha Taifa",
+      "region": "Mkoa",
+      "regionPlaceholder": "Chagua mkoa",
+      "district": "Wilaya",
+      "employer": "Jina la mwajiri",
+      "monthlySalary": "Mshahara halisi wa mwezi (TZS)",
+      "groupName": "Jina la kikundi",
+      "memberCount": "Idadi ya wanachama",
+      "businessType": "Aina ya biashara",
+      "businessTypePlaceholder": "mf. duka la rejareja, mgahawa",
+      "monthlyRevenue": "Wastani wa mauzo kwa mwezi (TZS)",
+      "assetDescription": "Mali unayotaka kununua",
+      "assetDescriptionPlaceholder": "mf. pikipiki aina ya TVS",
+      "assetPrice": "Bei ya mali (TZS)",
+      "consentTerms": "Nakubali <terms>Vigezo na Masharti</terms> na <privacy>Sera ya Faragha</privacy>.",
+      "consentContact": "Nakubali Jamii Microcredit iwasiliane nami kwa simu, SMS au WhatsApp kuhusu maombi haya.",
+      "honeypot": "Acha sehemu hii wazi"
+    },
+    "workTitle": {
+      "group": "Kuhusu kikundi chako",
+      "salary": "Kuhusu ajira yako",
+      "asset": "Kuhusu mali",
+      "business": "Kuhusu biashara yako"
+    },
+    "reviewTitle": "Hakiki taarifa zako",
+    "reviewText": "Tafadhali thibitisha kuwa kila kitu ni sahihi kabla ya kutuma.",
+    "edit": "Hariri",
+    "back": "Rudi",
+    "next": "Endelea",
+    "submit": "Tuma maombi",
+    "submitting": "Inatuma…",
+    "estimate": "Makadirio ya rejesho la mwezi",
+    "notProvided": "Haijajazwa",
+    "toast": {
+      "success": "Maombi yamepokelewa!",
+      "error": "Hatukuweza kutuma maombi yako. Tafadhali jaribu tena au tupigie simu.",
+      "fixErrors": "Tafadhali rekebisha sehemu zilizoonyeshwa."
+    },
+    "success": {
+      "title": "Maombi yamepokelewa",
+      "text": "Asante, {name}. Maombi yako yametumwa kwa timu yetu ya mikopo.",
+      "reference": "Namba yako ya kumbukumbu",
+      "referenceHint": "Hifadhi namba hii. Utaihitaji tutakapowasiliana nawe.",
+      "nextTitle": "Nini kinafuata",
+      "next": [
+        "Afisa mikopo atakupigia, kwa kawaida ndani ya siku moja ya kazi.",
+        "Andaa nyaraka zinazohitajika kwa aina ya mkopo wako.",
+        "Baada ya tathmini na idhini, pesa zako zitatumwa benki au kwenye pesa kwa simu."
+      ],
+      "home": "Rudi mwanzo",
+      "requirements": "Tazama mahitaji"
+    }
+  },
+  "validation": {
+    "required": "Sehemu hii inahitajika",
+    "loanType": "Tafadhali chagua aina ya mkopo",
+    "amountMin": "Kiasi cha chini ni {min}",
+    "amountMax": "Kiasi cha juu ni {max}",
+    "termRange": "Chagua kati ya miezi {min} na {max}",
+    "nameMin": "Tafadhali andika jina lako kamili",
+    "phone": "Andika namba sahihi ya Tanzania, mf. 0712 345 678 au +255 712 345 678",
+    "email": "Andika barua pepe sahihi",
+    "nida": "Namba ya NIDA lazima iwe na tarakimu 20",
+    "positive": "Andika kiasi kikubwa kuliko sifuri",
+    "memberCount": "Kikundi kinahitaji angalau wanachama 5",
+    "consent": "Lazima ukubali ili kuendelea",
+    "tooLong": "Maandishi ni marefu mno"
+  },
+  "legal": {
+    "updated": "Imesasishwa mwisho: {date}",
+    "placeholder": "KISHIKA NAFASI: Hati hii ni rasimu na lazima ipitiwe na mwanasheria mwenye sifa kabla ya kuzinduliwa.",
+    "privacy": {
+      "sections": [
+        { "title": "1. Sisi ni nani", "body": "Jamii Microcredit (\"sisi\") ni mtoa huduma ndogo za fedha nchini Tanzania. Sera hii inaeleza jinsi tunavyoshughulikia taarifa zako binafsi unapotumia tovuti na huduma zetu." },
+        { "title": "2. Taarifa tunazokusanya", "body": "Unapoomba mkopo au kuwasiliana nasi tunaweza kukusanya jina lako, namba ya simu, barua pepe, namba ya Kitambulisho cha Taifa (NIDA), anwani, taarifa za ajira au biashara na taarifa za mkopo." },
+        { "title": "3. Jinsi tunavyozitumia", "body": "Tunatumia taarifa zako kushughulikia maombi yako, kutathmini uwezo wa kukopa, kuwasiliana nawe kuhusu mkopo wako, kutimiza wajibu wa kisheria na kiudhibiti, na kuboresha huduma zetu." },
+        { "title": "4. Kushirikisha wengine", "body": "Hatuuzi taarifa zako. Tunaweza kuzishirikisha na taasisi za kumbukumbu za mikopo, mamlaka za udhibiti, na watoa huduma wanaotusaidia kufanya kazi, kama inavyoruhusiwa na sheria za Tanzania." },
+        { "title": "5. Usalama na muda wa kuhifadhi", "body": "Tunalinda taarifa zako kwa hatua stahiki za kiufundi na kiutawala na tunazihifadhi kwa muda unaohitajika tu au unaotakiwa kisheria." },
+        { "title": "6. Haki zako", "body": "Unaweza kuomba kupata, kusahihisha au kufuta taarifa zako binafsi, kwa kuzingatia matakwa ya kisheria, kwa kuwasiliana nasi." },
+        { "title": "7. Mawasiliano", "body": "Kwa maswali kuhusu faragha, wasiliana nasi kupitia maelezo yaliyo kwenye ukurasa wa Wasiliana Nasi." }
+      ]
+    },
+    "terms": {
+      "sections": [
+        { "title": "1. Kuhusu masharti haya", "body": "Masharti haya yanasimamia matumizi yako ya tovuti ya Jamii Microcredit. Kwa kutumia tovuti hii unakubaliana nayo." },
+        { "title": "2. Kwa taarifa tu", "body": "Maudhui ya tovuti hii, ikiwemo kikokotoo cha mkopo, ni kwa taarifa za jumla. Matokeo ya kikokotoo ni makadirio na si ofa ya mkopo." },
+        { "title": "3. Maombi ya mkopo", "body": "Kutuma maombi hakuhakikishi idhini. Mikopo yote inategemea tathmini, idhini na mkataba wa mkopo uliosainiwa, ambao utaeleza masharti yanayofunga." },
+        { "title": "4. Usahihi wa taarifa", "body": "Unakubali kuwa taarifa unazotoa ni za kweli na kamili. Kutoa taarifa za uongo kunaweza kusababisha maombi kukataliwa au hatua za kisheria." },
+        { "title": "5. Dhima", "body": "Kwa kiwango kinachoruhusiwa na sheria, Jamii Microcredit haiwajibiki kwa hasara zinazotokana na matumizi ya tovuti hii." },
+        { "title": "6. Sheria inayotumika", "body": "Masharti haya yanasimamiwa na sheria za Jamhuri ya Muungano wa Tanzania." }
+      ]
+    }
+  },
+  "notFound": {
+    "title": "Ukurasa haukupatikana",
+    "text": "Samahani, hatukuweza kupata ukurasa unaoutafuta.",
+    "home": "Nenda ukurasa wa mwanzo"
+  },
+  "error": {
+    "title": "Kuna hitilafu",
+    "text": "Tafadhali jaribu tena. Tatizo likiendelea, tupigie simu.",
+    "retry": "Jaribu tena"
+  }
+}

@@ -1,0 +1,179 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  /* Brand extras */
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-gold-text: var(--gold-text);
+  --color-tint: var(--tint);
+  --color-band: var(--band);
+  --color-band-foreground: var(--band-foreground);
+  --color-success: var(--success);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -8px rgb(15 23 42 / 0.1);
+  --shadow-lift: 0 2px 4px rgb(15 23 42 / 0.05), 0 20px 40px -16px rgb(15 23 42 / 0.2);
+}
+
+/*
+ * Light theme. Brand colours are taken from the Jamii logo: forest/emerald green + warm gold.
+ * All text/background pairs below meet WCAG AA (≥ 4.5:1 for text).
+ */
+:root {
+  --radius: 0.75rem;
+
+  --background: #ffffff;
+  --foreground: #0f172a; /* slate-900 */
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --popover: #ffffff;
+  --popover-foreground: #0f172a;
+
+  --primary: #17624a; /* deep emerald, 6.9:1 on white */
+  --primary-foreground: #ffffff;
+  --secondary: #e9f4ef;
+  --secondary-foreground: #124d3a;
+  --muted: #f1f5f9;
+  --muted-foreground: #475569; /* slate-600, 7.6:1 */
+  --accent: #eaf4ef;
+  --accent-foreground: #124d3a;
+  --destructive: #b91c1c;
+  --border: #e2e8f0;
+  --input: #8492a6; /* ≥ 3:1 for form-field boundaries */
+  --ring: #17624a;
+
+  --gold: #e2b04a; /* key CTA background; dark text on top */
+  --gold-foreground: #1c1407;
+  --gold-text: #8a5f10; /* gold used as text on light bg, 5.4:1 */
+  --tint: #f5faf7;
+  --band: #134f3c;
+  --band-foreground: #ffffff;
+  --success: #15803d;
+}
+
+/* Dark theme: deep navy-slate, not pure black. Cards sit slightly lighter. */
+.dark {
+  --background: #0b1220;
+  --foreground: #e5ebf3;
+  --card: #111b2e;
+  --card-foreground: #e5ebf3;
+  --popover: #111b2e;
+  --popover-foreground: #e5ebf3;
+
+  --primary: #4fc99b; /* brightened emerald, 9.6:1 on bg */
+  --primary-foreground: #04170f;
+  --secondary: #16233a;
+  --secondary-foreground: #e5ebf3;
+  --muted: #16233a;
+  --muted-foreground: #9fb0c6; /* 7.9:1 on bg */
+  --accent: #172a3f;
+  --accent-foreground: #e5ebf3;
+  --destructive: #f87171;
+  --border: rgb(148 163 184 / 0.16);
+  --input: rgb(148 163 184 / 0.45);
+  --ring: #4fc99b;
+
+  --gold: #e8b94f;
+  --gold-foreground: #1c1407;
+  --gold-text: #f0c766;
+  --tint: #0e1729;
+  --band: #0f3a2d;
+  --band-foreground: #ffffff;
+  --success: #4ade80;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading tracking-tight text-balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    @apply mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8;
+  }
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+  /* Faint grid pattern for section rhythm */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, color-mix(in oklab, var(--primary) 7%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklab, var(--primary) 7%, transparent) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .bg-dots {
+    background-image: radial-gradient(color-mix(in oklab, var(--band-foreground) 14%, transparent) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .card-lift {
+    @apply transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-1 hover:shadow-lift motion-reduce:hover:translate-y-0;
+  }
+}
